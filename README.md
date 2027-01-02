@@ -43,4 +43,4 @@ Abrir `index.html` en el navegador.
 
 ---
 
-Gracias por pasar. Si te interesa charlar, escribime.
+Gracias por pasar. Si querés charlar o tenés una propuesta, no dudes en [escribirme](mailto:fedepolitodev@gmail.com).
